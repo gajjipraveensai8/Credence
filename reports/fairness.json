@@ -1,0 +1,495 @@
+{
+  "sex": {
+    "groups": {
+      "1": {
+        "count": 1796,
+        "positive_prediction_rate": 0.5038975501113586,
+        "observed_default_rate": 0.23942093541202672,
+        "true_positive_rate": 0.7930232558139535,
+        "false_positive_rate": 0.4128843338213763
+      },
+      "2": {
+        "count": 2704,
+        "positive_prediction_rate": 0.4504437869822485,
+        "observed_default_rate": 0.20894970414201183,
+        "true_positive_rate": 0.7646017699115044,
+        "false_positive_rate": 0.36746143057503505
+      }
+    },
+    "demographic_parity_difference": 0.0534537631291101,
+    "demographic_parity_ratio": 0.8939193827846611
+  },
+  "education": {
+    "groups": {
+      "0": {
+        "count": 2,
+        "positive_prediction_rate": 0.0,
+        "observed_default_rate": 0.0,
+        "true_positive_rate": null,
+        "false_positive_rate": 0.0
+      },
+      "1": {
+        "count": 1610,
+        "positive_prediction_rate": 0.4074534161490683,
+        "observed_default_rate": 0.19316770186335402,
+        "true_positive_rate": 0.7427652733118971,
+        "false_positive_rate": 0.32717474980754424
+      },
+      "2": {
+        "count": 2081,
+        "positive_prediction_rate": 0.49735703988467084,
+        "observed_default_rate": 0.2340221047573282,
+        "true_positive_rate": 0.8069815195071869,
+        "false_positive_rate": 0.4027603513174404
+      },
+      "3": {
+        "count": 748,
+        "positive_prediction_rate": 0.553475935828877,
+        "observed_default_rate": 0.2580213903743315,
+        "true_positive_rate": 0.7668393782383419,
+        "false_positive_rate": 0.47927927927927927
+      },
+      "4": {
+        "count": 20,
+        "positive_prediction_rate": 0.45,
+        "observed_default_rate": 0.05,
+        "true_positive_rate": 1.0,
+        "false_positive_rate": 0.42105263157894735
+      },
+      "5": {
+        "count": 32,
+        "positive_prediction_rate": 0.15625,
+        "observed_default_rate": 0.0625,
+        "true_positive_rate": 0.0,
+        "false_positive_rate": 0.16666666666666666
+      },
+      "6": {
+        "count": 7,
+        "positive_prediction_rate": 0.5714285714285714,
+        "observed_default_rate": 0.14285714285714285,
+        "true_positive_rate": 0.0,
+        "false_positive_rate": 0.6666666666666666
+      }
+    },
+    "demographic_parity_difference": 0.5714285714285714,
+    "demographic_parity_ratio": 0.0
+  },
+  "marriage": {
+    "groups": {
+      "0": {
+        "count": 5,
+        "positive_prediction_rate": 0.4,
+        "observed_default_rate": 0.0,
+        "true_positive_rate": null,
+        "false_positive_rate": 0.4
+      },
+      "1": {
+        "count": 2074,
+        "positive_prediction_rate": 0.46190935390549664,
+        "observed_default_rate": 0.23963355834136935,
+        "true_positive_rate": 0.7766599597585513,
+        "false_positive_rate": 0.362714013950539
+      },
+      "2": {
+        "count": 2375,
+        "positive_prediction_rate": 0.4808421052631579,
+        "observed_default_rate": 0.2054736842105263,
+        "true_positive_rate": 0.7766393442622951,
+        "false_positive_rate": 0.40434552199258084
+      },
+      "3": {
+        "count": 46,
+        "positive_prediction_rate": 0.45652173913043476,
+        "observed_default_rate": 0.21739130434782608,
+        "true_positive_rate": 0.8,
+        "false_positive_rate": 0.3611111111111111
+      }
+    },
+    "demographic_parity_difference": 0.08084210526315788,
+    "demographic_parity_ratio": 0.8318739054290718
+  },
+  "age": {
+    "groups": {
+      "21": {
+        "count": 7,
+        "positive_prediction_rate": 0.5714285714285714,
+        "observed_default_rate": 0.14285714285714285,
+        "true_positive_rate": 1.0,
+        "false_positive_rate": 0.5
+      },
+      "22": {
+        "count": 82,
+        "positive_prediction_rate": 0.8048780487804879,
+        "observed_default_rate": 0.2804878048780488,
+        "true_positive_rate": 0.8695652173913043,
+        "false_positive_rate": 0.7796610169491526
+      },
+      "23": {
+        "count": 131,
+        "positive_prediction_rate": 0.6183206106870229,
+        "observed_default_rate": 0.2366412213740458,
+        "true_positive_rate": 0.8709677419354839,
+        "false_positive_rate": 0.54
+      },
+      "24": {
+        "count": 196,
+        "positive_prediction_rate": 0.6071428571428571,
+        "observed_default_rate": 0.2602040816326531,
+        "true_positive_rate": 0.9019607843137255,
+        "false_positive_rate": 0.503448275862069
+      },
+      "25": {
+        "count": 165,
+        "positive_prediction_rate": 0.6303030303030303,
+        "observed_default_rate": 0.2787878787878788,
+        "true_positive_rate": 0.8478260869565217,
+        "false_positive_rate": 0.5462184873949579
+      },
+      "26": {
+        "count": 210,
+        "positive_prediction_rate": 0.4857142857142857,
+        "observed_default_rate": 0.23809523809523808,
+        "true_positive_rate": 0.74,
+        "false_positive_rate": 0.40625
+      },
+      "27": {
+        "count": 212,
+        "positive_prediction_rate": 0.46226415094339623,
+        "observed_default_rate": 0.21226415094339623,
+        "true_positive_rate": 0.7333333333333333,
+        "false_positive_rate": 0.38922155688622756
+      },
+      "28": {
+        "count": 216,
+        "positive_prediction_rate": 0.4398148148148148,
+        "observed_default_rate": 0.16666666666666666,
+        "true_positive_rate": 0.8333333333333334,
+        "false_positive_rate": 0.3611111111111111
+      },
+      "29": {
+        "count": 238,
+        "positive_prediction_rate": 0.3403361344537815,
+        "observed_default_rate": 0.15966386554621848,
+        "true_positive_rate": 0.7894736842105263,
+        "false_positive_rate": 0.255
+      },
+      "30": {
+        "count": 203,
+        "positive_prediction_rate": 0.4236453201970443,
+        "observed_default_rate": 0.17733990147783252,
+        "true_positive_rate": 0.8055555555555556,
+        "false_positive_rate": 0.3413173652694611
+      },
+      "31": {
+        "count": 152,
+        "positive_prediction_rate": 0.3815789473684211,
+        "observed_default_rate": 0.19736842105263158,
+        "true_positive_rate": 0.6666666666666666,
+        "false_positive_rate": 0.3114754098360656
+      },
+      "32": {
+        "count": 142,
+        "positive_prediction_rate": 0.3591549295774648,
+        "observed_default_rate": 0.18309859154929578,
+        "true_positive_rate": 0.6153846153846154,
+        "false_positive_rate": 0.3017241379310345
+      },
+      "33": {
+        "count": 156,
+        "positive_prediction_rate": 0.3974358974358974,
+        "observed_default_rate": 0.15384615384615385,
+        "true_positive_rate": 0.6666666666666666,
+        "false_positive_rate": 0.3484848484848485
+      },
+      "34": {
+        "count": 175,
+        "positive_prediction_rate": 0.44,
+        "observed_default_rate": 0.19428571428571428,
+        "true_positive_rate": 0.8529411764705882,
+        "false_positive_rate": 0.3404255319148936
+      },
+      "35": {
+        "count": 163,
+        "positive_prediction_rate": 0.4723926380368098,
+        "observed_default_rate": 0.22699386503067484,
+        "true_positive_rate": 0.8108108108108109,
+        "false_positive_rate": 0.373015873015873
+      },
+      "36": {
+        "count": 167,
+        "positive_prediction_rate": 0.47904191616766467,
+        "observed_default_rate": 0.2754491017964072,
+        "true_positive_rate": 0.7391304347826086,
+        "false_positive_rate": 0.38016528925619836
+      },
+      "37": {
+        "count": 160,
+        "positive_prediction_rate": 0.4125,
+        "observed_default_rate": 0.23125,
+        "true_positive_rate": 0.8108108108108109,
+        "false_positive_rate": 0.2926829268292683
+      },
+      "38": {
+        "count": 138,
+        "positive_prediction_rate": 0.47101449275362317,
+        "observed_default_rate": 0.16666666666666666,
+        "true_positive_rate": 0.782608695652174,
+        "false_positive_rate": 0.40869565217391307
+      },
+      "39": {
+        "count": 156,
+        "positive_prediction_rate": 0.38461538461538464,
+        "observed_default_rate": 0.21153846153846154,
+        "true_positive_rate": 0.696969696969697,
+        "false_positive_rate": 0.3008130081300813
+      },
+      "40": {
+        "count": 130,
+        "positive_prediction_rate": 0.5076923076923077,
+        "observed_default_rate": 0.23846153846153847,
+        "true_positive_rate": 0.6451612903225806,
+        "false_positive_rate": 0.46464646464646464
+      },
+      "41": {
+        "count": 143,
+        "positive_prediction_rate": 0.4405594405594406,
+        "observed_default_rate": 0.23076923076923078,
+        "true_positive_rate": 0.6666666666666666,
+        "false_positive_rate": 0.37272727272727274
+      },
+      "42": {
+        "count": 116,
+        "positive_prediction_rate": 0.4827586206896552,
+        "observed_default_rate": 0.3017241379310345,
+        "true_positive_rate": 0.8,
+        "false_positive_rate": 0.345679012345679
+      },
+      "43": {
+        "count": 105,
+        "positive_prediction_rate": 0.4380952380952381,
+        "observed_default_rate": 0.1619047619047619,
+        "true_positive_rate": 0.7647058823529411,
+        "false_positive_rate": 0.375
+      },
+      "44": {
+        "count": 107,
+        "positive_prediction_rate": 0.4766355140186916,
+        "observed_default_rate": 0.2523364485981308,
+        "true_positive_rate": 0.7777777777777778,
+        "false_positive_rate": 0.375
+      },
+      "45": {
+        "count": 89,
+        "positive_prediction_rate": 0.42696629213483145,
+        "observed_default_rate": 0.1797752808988764,
+        "true_positive_rate": 0.875,
+        "false_positive_rate": 0.3287671232876712
+      },
+      "46": {
+        "count": 96,
+        "positive_prediction_rate": 0.4895833333333333,
+        "observed_default_rate": 0.3020833333333333,
+        "true_positive_rate": 0.7931034482758621,
+        "false_positive_rate": 0.3582089552238806
+      },
+      "47": {
+        "count": 77,
+        "positive_prediction_rate": 0.45454545454545453,
+        "observed_default_rate": 0.16883116883116883,
+        "true_positive_rate": 0.9230769230769231,
+        "false_positive_rate": 0.359375
+      },
+      "48": {
+        "count": 80,
+        "positive_prediction_rate": 0.575,
+        "observed_default_rate": 0.2625,
+        "true_positive_rate": 0.9523809523809523,
+        "false_positive_rate": 0.4406779661016949
+      },
+      "49": {
+        "count": 66,
+        "positive_prediction_rate": 0.6060606060606061,
+        "observed_default_rate": 0.30303030303030304,
+        "true_positive_rate": 0.7,
+        "false_positive_rate": 0.5652173913043478
+      },
+      "50": {
+        "count": 57,
+        "positive_prediction_rate": 0.5087719298245614,
+        "observed_default_rate": 0.21052631578947367,
+        "true_positive_rate": 0.5833333333333334,
+        "false_positive_rate": 0.4888888888888889
+      },
+      "51": {
+        "count": 54,
+        "positive_prediction_rate": 0.4444444444444444,
+        "observed_default_rate": 0.3333333333333333,
+        "true_positive_rate": 0.5555555555555556,
+        "false_positive_rate": 0.3888888888888889
+      },
+      "52": {
+        "count": 42,
+        "positive_prediction_rate": 0.6190476190476191,
+        "observed_default_rate": 0.19047619047619047,
+        "true_positive_rate": 1.0,
+        "false_positive_rate": 0.5294117647058824
+      },
+      "53": {
+        "count": 37,
+        "positive_prediction_rate": 0.5675675675675675,
+        "observed_default_rate": 0.24324324324324326,
+        "true_positive_rate": 1.0,
+        "false_positive_rate": 0.42857142857142855
+      },
+      "54": {
+        "count": 47,
+        "positive_prediction_rate": 0.44680851063829785,
+        "observed_default_rate": 0.2765957446808511,
+        "true_positive_rate": 0.6153846153846154,
+        "false_positive_rate": 0.38235294117647056
+      },
+      "55": {
+        "count": 40,
+        "positive_prediction_rate": 0.325,
+        "observed_default_rate": 0.15,
+        "true_positive_rate": 0.8333333333333334,
+        "false_positive_rate": 0.23529411764705882
+      },
+      "56": {
+        "count": 27,
+        "positive_prediction_rate": 0.4444444444444444,
+        "observed_default_rate": 0.2222222222222222,
+        "true_positive_rate": 0.8333333333333334,
+        "false_positive_rate": 0.3333333333333333
+      },
+      "57": {
+        "count": 23,
+        "positive_prediction_rate": 0.391304347826087,
+        "observed_default_rate": 0.21739130434782608,
+        "true_positive_rate": 0.8,
+        "false_positive_rate": 0.2777777777777778
+      },
+      "58": {
+        "count": 19,
+        "positive_prediction_rate": 0.5263157894736842,
+        "observed_default_rate": 0.21052631578947367,
+        "true_positive_rate": 1.0,
+        "false_positive_rate": 0.4
+      },
+      "59": {
+        "count": 14,
+        "positive_prediction_rate": 0.5714285714285714,
+        "observed_default_rate": 0.21428571428571427,
+        "true_positive_rate": 0.3333333333333333,
+        "false_positive_rate": 0.6363636363636364
+      },
+      "60": {
+        "count": 14,
+        "positive_prediction_rate": 0.5,
+        "observed_default_rate": 0.5714285714285714,
+        "true_positive_rate": 0.625,
+        "false_positive_rate": 0.3333333333333333
+      },
+      "61": {
+        "count": 9,
+        "positive_prediction_rate": 0.4444444444444444,
+        "observed_default_rate": 0.3333333333333333,
+        "true_positive_rate": 1.0,
+        "false_positive_rate": 0.16666666666666666
+      },
+      "62": {
+        "count": 7,
+        "positive_prediction_rate": 0.42857142857142855,
+        "observed_default_rate": 0.42857142857142855,
+        "true_positive_rate": 0.6666666666666666,
+        "false_positive_rate": 0.25
+      },
+      "63": {
+        "count": 6,
+        "positive_prediction_rate": 0.8333333333333334,
+        "observed_default_rate": 0.3333333333333333,
+        "true_positive_rate": 1.0,
+        "false_positive_rate": 0.75
+      },
+      "64": {
+        "count": 9,
+        "positive_prediction_rate": 0.3333333333333333,
+        "observed_default_rate": 0.2222222222222222,
+        "true_positive_rate": 1.0,
+        "false_positive_rate": 0.14285714285714285
+      },
+      "65": {
+        "count": 5,
+        "positive_prediction_rate": 0.6,
+        "observed_default_rate": 0.2,
+        "true_positive_rate": 1.0,
+        "false_positive_rate": 0.5
+      },
+      "66": {
+        "count": 2,
+        "positive_prediction_rate": 0.0,
+        "observed_default_rate": 0.0,
+        "true_positive_rate": null,
+        "false_positive_rate": 0.0
+      },
+      "67": {
+        "count": 1,
+        "positive_prediction_rate": 1.0,
+        "observed_default_rate": 0.0,
+        "true_positive_rate": null,
+        "false_positive_rate": 1.0
+      },
+      "68": {
+        "count": 3,
+        "positive_prediction_rate": 0.6666666666666666,
+        "observed_default_rate": 0.3333333333333333,
+        "true_positive_rate": 1.0,
+        "false_positive_rate": 0.5
+      },
+      "69": {
+        "count": 1,
+        "positive_prediction_rate": 0.0,
+        "observed_default_rate": 0.0,
+        "true_positive_rate": null,
+        "false_positive_rate": 0.0
+      },
+      "70": {
+        "count": 1,
+        "positive_prediction_rate": 0.0,
+        "observed_default_rate": 1.0,
+        "true_positive_rate": 0.0,
+        "false_positive_rate": null
+      },
+      "71": {
+        "count": 1,
+        "positive_prediction_rate": 1.0,
+        "observed_default_rate": 0.0,
+        "true_positive_rate": null,
+        "false_positive_rate": 1.0
+      },
+      "73": {
+        "count": 1,
+        "positive_prediction_rate": 1.0,
+        "observed_default_rate": 1.0,
+        "true_positive_rate": 1.0,
+        "false_positive_rate": null
+      },
+      "75": {
+        "count": 1,
+        "positive_prediction_rate": 0.0,
+        "observed_default_rate": 0.0,
+        "true_positive_rate": null,
+        "false_positive_rate": 0.0
+      },
+      "79": {
+        "count": 1,
+        "positive_prediction_rate": 0.0,
+        "observed_default_rate": 0.0,
+        "true_positive_rate": null,
+        "false_positive_rate": 0.0
+      }
+    },
+    "demographic_parity_difference": 1.0,
+    "demographic_parity_ratio": 0.0
+  }
+}
